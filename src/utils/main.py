@@ -24,7 +24,7 @@ def main() -> None:
         target = url.parse_url(args.url)
         is_alive, latency_ms = engine.check_resource(target, args.timeout)
         if is_alive:
-            print(f"Server responded. Ping - {latency_ms}")
+            print(f"Server responded. Ping - {latency_ms:.0f} ms")
         else:
             print("Connection timeout. Server doesn't response.")
             sys.exit(1)
